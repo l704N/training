@@ -11,3 +11,4 @@ float64 left_phi1     # 左腿近端关节 joint_left_phi1   -> ctrl[2]  (ctrlra
 float64 left_phi4     # 左腿远端关节 joint_left_phi4   -> ctrl[3]  (ctrlrange ±6.0)
 float64 right_wheel   # 右轮        right_wheel_torque -> ctrl[4]  (ctrlrange ±2.0)
 float64 left_wheel    # 左轮        left_wheel_torque  -> ctrl[5]  (ctrlrange ±2.0)
+   

@@ -144,7 +144,7 @@ if __name__ == "__main__":
     roll = 0.0
     current_v = 0.0 
     
-    # 状态标志：记录整车上一周期是否触发了空中保护状态
+    # 状态标志：记录整车上一周期是否触发了空中保护状态 
     robot_is_airborne = False
     
     five_links_right = five_links_param(dt=dt)
@@ -154,8 +154,8 @@ if __name__ == "__main__":
     
     left_yaw_pid = PIDController(0.5, 0.0, 1.0, 2.0, 0.0, feedforward=0.0)
     right_yaw_pid = PIDController(0.5, 0.0, 1.0, 2.0, 0.0, feedforward=0.0)
-    left_L0_pid = PIDController(700.0, 0.0, 5.0, 150.0, 0.0, feedforward=0.0)
-    right_L0_pid = PIDController(700.0, 0.0, 5.0, 150.0, 0.0, feedforward=0.0)
+    left_L0_pid = PIDController(500.0, 0.0, 5.0, 150.0, 0.0, feedforward=0.0)
+    right_L0_pid = PIDController(500.0, 0.0, 5.0, 150.0, 0.0, feedforward=0.0)
     
     m = mujoco.MjModel.from_xml_path('mjcf/robot.xml')
     d = mujoco.MjData(m)

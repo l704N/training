@@ -1,0 +1,49 @@
+[1mdiff --git a/01-first-assignment/password_checker.cpp b/01-first-assignment/password_checker.cpp[m
+[1mindex cde9917..ded84ee 100644[m
+[1m--- a/01-first-assignment/password_checker.cpp[m
+[1m+++ b/01-first-assignment/password_checker.cpp[m
+[36m@@ -1,10 +1,17 @@[m
+ #include <iostream>[m
+ #include <string>[m
+[31m-[m
+[32m+[m[32m/*[m
+[32m+[m[32m第5行lower<=ch<=upper；[m
+[32m+[m[32m第16行改为>=10；[m
+[32m+[m[32m第19行0，9改为'0','9'；[m
+[32m+[m[32m第29行删掉password后面大写S；[m
+[32m+[m[32m输入"Cai Xukun Ikun114514"[m
+[32m+[m[32m返回VALID[m
+[32m+[m[32m*/[m
+ bool contains_between(const std::string& text, char lower, char upper) {[m
+     for (char ch : text) {[m
+[31m-        if (lower < ch && ch < upper) {[m
+[31m-            return true;[m
+[32m+[m[32m        if (lower <= ch && ch <= upper) {[m
+[32m+[m[32m            return true;//=[m
+         }[m
+     }[m
+     return false;[m
+[36m@@ -13,10 +20,10 @@[m [mbool contains_between(const std::string& text, char lower, char upper) {[m
+ bool check_password(const std::string& first_name,[m
+                     const std::string& last_name,[m
+                     const std::string& password) {[m
+[31m-    bool length_ok = password.size() <= 10;[m
+[32m+[m[32m    bool length_ok = password.size() >= 10;//>=10[m
+     bool upper_ok = contains_between(password, 'A', 'Z');[m
+     bool lower_ok = contains_between(password, 'a', 'z');[m
+[31m-    bool digit_ok = contains_between(password, 0, 9);[m
+[32m+[m[32m    bool digit_ok = contains_between(password, '0', '9');//'0'[m
+     bool name_ok = password.find(first_name) == std::string::npos &&[m
+                    password.find(last_name) == std::string::npos;[m
+     int checked = 0;[m
+[36m@@ -24,8 +31,9 @@[m [mbool check_password(const std::string& first_name,[m
+ }[m
+ [m
+ int main() {[m
+[32m+[m[32m    std::cout << "输入：名 姓 密码:";[m
+     std::string first_name, last_name, password;[m
+[31m-    if (!(std::cin >> first_name >> last_name >> password)) {[m
+[32m+[m[32m    if (!(std::cin >> first_name >> last_name >> password)) {//delet S[m
+         std::cerr << "请输入：名 姓 密码\n";[m
+         return 1;[m
+     }[m
