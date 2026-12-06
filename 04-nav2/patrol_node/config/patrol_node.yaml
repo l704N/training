@@ -1,0 +1,18 @@
+patrol_node:
+  ros__parameters:
+    use_sim_time: true
+    frame_id: "map"
+
+    # 留空表示读取本包安装目录下的 config/patrol_points.yaml。
+    # 失败场景可以通过 launch 参数或 -p points_file:=... 覆盖。
+    points_file: ""
+
+    # 单点看门狗：从目标被接受开始计时，超时主动 cancel。
+    goal_timeout_sec: 120.0
+
+    # 首次失败 + 最多重试 1 次，即每个点最多 2 次尝试。
+    max_retries: 1
+    retry_interval_sec: 2.0
+
+    # skip: 记录失败后继续下一点；stop: 立即结束巡逻。
+    on_failure: "skip"

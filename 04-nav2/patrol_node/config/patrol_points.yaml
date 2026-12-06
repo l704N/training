@@ -1,0 +1,27 @@
+# 巡逻点位配置：修改本文件即可调整顺序或增删点位，不需要改节点源码。
+# 坐标单位为米，yaw 单位为弧度，frame_id 必须与 patrol_node.yaml 一致。
+#
+# 下面几个点位于 Humble 默认 turtlebot3_world 地图的可通行区域内。
+frame_id: map
+points:
+  - name: A
+    x: -2.00
+    y: 0.00
+    yaw: 0.00
+
+
+  - name: D
+    x: 2.00
+    y: 0.00
+    yaw: 3.14
+    
+  - name: C
+    x: 0.00
+    y: -2.00
+    yaw: -1.57
+    
+    
+ # - name: B
+ #   x: 0.00
+ #   y: 2.00
+ #   yaw: 1.57

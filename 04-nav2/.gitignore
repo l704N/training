@@ -1,0 +1,12 @@
+# colcon 构建产物，不要提交
+build/
+install/
+log/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 验收录屏文件较大，使用外部链接提交，不纳入 Git
+*.mp4
+*.MP4
