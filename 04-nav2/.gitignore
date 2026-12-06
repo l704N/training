@@ -10,3 +10,6 @@ __pycache__/
 # 验收录屏文件较大，使用外部链接提交，不纳入 Git
 *.mp4
 *.MP4
+
+# LibreOffice 临时锁文件
+.~lock.*#

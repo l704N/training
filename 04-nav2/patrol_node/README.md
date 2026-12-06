@@ -1,4 +1,5 @@
 # 自动巡逻节点运行说明（选做）
+【小车自动寻路】 https://www.bilibili.com/video/BV1GKCTzeE9G/?share_source=copy_web&vd_source=e5d94227e16a7562a897f1d5b06c837e
 
 本节点使用 原生 `rclpy` ActionClient 顺序执行
 `navigate_to_pose` 目标。只有 Action 返回 `STATUS_SUCCEEDED` 时，程序才把该点记为
